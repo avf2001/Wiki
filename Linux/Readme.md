@@ -1,6 +1,7 @@
 * [Безопасность](Security/Readme.md)
 * [Файрвол](Firewall.md)
 * [SSH](SSH.md)
+* [Su и sudo](Su%20and%20sudo.md)
 * [Сеть](Network.md)
 * [Советы](Tips.md)
 * [Обслуживание сервера](Server%20Maintenance.md)
