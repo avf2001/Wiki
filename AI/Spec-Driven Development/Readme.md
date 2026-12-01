@@ -1,7 +1,6 @@
+# Spec-Driven Development
 - [Терминология]()
   - [Memory Bank]()
-
-# Spec-Driven Development
 
 ## Терминология
 
