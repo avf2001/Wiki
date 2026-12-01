@@ -1,6 +1,6 @@
 - [Coding Agents](Coding%20Agents/Readme.md)
 - [Claude Code]()
-- [Opencode]()
+- [Opencode](Opencode/README.md)
 - [Spec-Driven Development]()
 
 # Сценарии использования ИИ в разработке:
