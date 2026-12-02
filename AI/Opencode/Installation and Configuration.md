@@ -1,21 +1,19 @@
+# OpenCode
 - [Установка]()
-- [Обновление]()
-  - [npm]()
+- [Обновление]()  
 - [Конфигурация]()
 
-# Установка
-## npm
+## Установка
 ```shell
 npm install -g opencode-ai
 ```
 
-# Обновление
-## npm
+## Обновление
 ```shell
 npm update -g opencode-ai
 ```
 
-# Конфигурации
+## Конфигурации
 Файл конфигурации
 ```
 ~/.config/opencode/opencode.json
