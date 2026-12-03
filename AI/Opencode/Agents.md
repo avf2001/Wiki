@@ -1,4 +1,9 @@
 # Агенты
-Настройка поведения агентов происходит в файле `opencode.json`. Агенты бывают двух видов: `primary` и `subagent`.
+Агенты бывают двух видов: `primary` и `subagent`.
+
+Настройка поведения агентов происходит в (один из вариантов):
+- файле `opencode.json` - json
+- глобально: ~/.config/opencode/agent/ - markdown
+- на уровне проекта: .opencode/agent/ - markdown
 
 ## Primary
