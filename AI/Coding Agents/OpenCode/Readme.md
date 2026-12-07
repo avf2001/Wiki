@@ -1,8 +1,8 @@
 # OpenCode
 
 ## Полезные плагины
-- [OpenCode Orchestrator](https://github.com/agnusdei1207/opencode-orchestrator)
-- [Conductor Plugin for OpenCode](https://github.com/derekbar90/opencode-conductor)
+- [**Conductor**](https://github.com/derekbar90/opencode-conductor)
+- [**Orchestrator**](https://github.com/agnusdei1207/opencode-orchestrator)
 - [**Superpowers**](https://github.com/obra/superpowers) - a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
 
 ## Workflows
