@@ -44,6 +44,11 @@ FluentResults is a lightweight .NET library developed to return an object indica
 <br/><br/>
 <br/><br/>
 
+## Verdict*
+[Github](https://github.com/BaryoDev/Verdict)
+<br/><br/>
+<br/><br/>
+
 # Guard Clause
 ## Ardalis.GuardClauses
 [Nuget](https://www.nuget.org/packages/Ardalis.GuardClauses)
