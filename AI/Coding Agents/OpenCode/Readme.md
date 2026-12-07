@@ -3,6 +3,7 @@
 ## Полезные плагины
 - [OpenCode Orchestrator](https://github.com/agnusdei1207/opencode-orchestrator)
 - [Conductor Plugin for OpenCode](https://github.com/derekbar90/opencode-conductor)
+- [**Superpowers**](https://github.com/obra/superpowers) - a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
 
 ## Workflows
 For a brownfield C# ASP.NET application, the most effective OpenCode workflows focus on **establishing context first**, then using **controlled, permission-scoped agents** to make incremental changes safely. Since you are working with an existing codebase, you should avoid letting the agent make broad, unconstrained edits.
