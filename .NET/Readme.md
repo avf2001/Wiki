@@ -3,4 +3,5 @@
 - [Runtime](Runtime.md)
 - [Диагностика](Diagnostics.md)
 - [Инструменты](Tools/README.md)
+- [Полезные библиотеки](Useful%20Libraries.md)
 - [Ресурсы](Resources.md)
