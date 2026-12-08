@@ -55,8 +55,9 @@ $ rm -rf .git # удалили подпапку .git
 ```
 working directory (modified) -> [git add] -> staging area (staged) -> [git commit] -> repository (commited)
 ## Статус репозитория
-```cmd
-> git status
+```shell
+git status
+git status --short     # удобная краткая версия
 ```
 Отменить изменения в staging area для filename.txt
 ```cmd
