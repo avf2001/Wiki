@@ -5,7 +5,6 @@
 * [Менеджеры паролей](#менеджеры-паролей)
 * [Электронные книги](#электронные-книги)
 * [Git клиенты](#git-клиенты)
-  * [SourceGit](#sourcegit)
 * [sysbench](#sysbench)
 * [File Managers](#file-managers)
 * [Офис](#офис)
