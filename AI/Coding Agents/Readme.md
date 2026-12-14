@@ -5,7 +5,7 @@
 ## Oh‑My‑Pi (OMP)
 [Site](https://omp.sh/) [Github](https://github.com/can1357/oh-my-pi)
 
-## [OpenCode](OpenCode/)
+## [OpenCode](OpenCode/Readme.md)
 [Site](https://opencode.ai/) [Continue Reading](OpenCode/Readme.md)
 
 ## Pi.dev
