@@ -1,5 +1,4 @@
 - [Coding Agents](Coding%20Agents/Readme.md)
-- [Claude Code]()
 - [Opencode](Opencode/README.md)
 - [Spec-Driven Development]()
 

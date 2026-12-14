@@ -1,6 +1,6 @@
 # Coding Agents
 
-## Claude Code
+## [Claude Code](Claude%20Code/)
 
 ## Oh‑My‑Pi (OMP)
 [Site](https://omp.sh/) [Github](https://github.com/can1357/oh-my-pi)
