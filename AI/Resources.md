@@ -21,6 +21,7 @@
 - [RouterAI](https://routerai.ru/)
 - [Veai](https://veai.ru/)
 - [SkillsBench](https://www.skillsbench.ai/)
+- [There's an AI for that](https://theresanaiforthat.com/) - база данных и поисковая система для AI-инструментов, которая помогает пользователям быстро находить подходящие AI-решения для любых конкретных задач.
 - [AI System Design Guide (github)](https://github.com/ombharatiya/ai-system-design-guide)
 
 ## UI Prototyping
