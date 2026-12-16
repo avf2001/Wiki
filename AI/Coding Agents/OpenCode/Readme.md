@@ -9,4 +9,5 @@
 opencode run
 opencode serve
 opencode agent
+opencode agent create new-agent
 ```
