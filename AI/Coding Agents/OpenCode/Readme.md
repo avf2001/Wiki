@@ -3,3 +3,10 @@
 - [Промпты](Prompts.md)
 - [Информация](Info.md)
 - [Инструменты](Tools.md)
+
+# Разобрать
+```shell
+opencode run
+opencode serve
+opencode agent
+```
