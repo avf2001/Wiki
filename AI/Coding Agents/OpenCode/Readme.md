@@ -6,7 +6,8 @@
 
 # Разобрать
 ```shell
-opencode run
+opencode run "..."
+opencode run --continue "..."
 opencode serve
 opencode agent
 opencode agent create new-agent
