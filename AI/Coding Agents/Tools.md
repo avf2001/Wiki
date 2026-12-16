@@ -1,5 +1,7 @@
 # Инструменты
 
+- [MCP серверы]()
+
 - [Git. Ship. Done.](https://github.com/open-gsd/gsd-core) - A light-weight meta-prompting, context engineering, and spec-driven development system for Claude Code, OpenCode, 
 Antigravity CLI, Kimi CLI, Kilo, Codex, Copilot, Cursor, Windsurf, and more. [Site](https://opengsd.net/)
 
@@ -8,13 +10,14 @@ Antigravity CLI, Kimi CLI, Kilo, Codex, Copilot, Cursor, Windsurf, and more. [Si
 ### Roslyn
 
 #### Установка
-1. Ввести команду
-```
+Ввести команду
+```shell
 dotnet tool install -g RoslynMcp
 ```
-
-или скачать nuget пакет https://www.nuget.org/packages/RoslynMcp
+или скачать nuget пакет `https://www.nuget.org/packages/RoslynMcp`
+```shell
 dotnet tool install --global --add-source ~ RoslynMcp --version 1.2.3
+```
 
 2. opencode.json file
 
