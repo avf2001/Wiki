@@ -1,12 +1,12 @@
 # Ресурсы
 
-- [Programming]()
 - [Tools]()
 - [Tutorials]()
 - [UI Prototyping]()
 - [Utils]()
 - [Voice](#voice)
 - [Обучение]()
+- [Программирование](#программирование)
 - [Российские агрегаторы](#российские-агрегаторы)
 
 ## Tools
@@ -31,10 +31,6 @@
 ## Tutorials
 - [GitHub Copilot CLI for Beginners](https://github.com/github/copilot-cli-for-beginners)
 
-## Programming
-- [ZZZ Code AI](https://zzzcode.ai/)
-- [OpenCodeReview](https://github.com/alibaba/open-code-review) - AI-powered code review CLI tool
-
 ## Utils
 - [llmfit](https://github.com/AlexsJones/llmfit) - llmfit inspects your CPU, system RAM, GPU(s), VRAM, and accelerator configuration to recommend models across popular quantizations.
 
@@ -43,6 +39,10 @@
 
 ## Обучение
 - [Learn Harness Engineering (github)](https://github.com/walkinglabs/learn-harness-engineering)
+
+## Программирование
+- [ZZZ Code AI](https://zzzcode.ai/)
+- [OpenCodeReview](https://github.com/alibaba/open-code-review) - AI-powered code review CLI tool
 
 ## Российские агрегаторы
 - [SimpleClaw](https://simple-claw.ru/)
