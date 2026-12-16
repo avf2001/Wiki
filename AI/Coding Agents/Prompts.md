@@ -14,3 +14,8 @@ Explain what this codebase does in a simple and understandable way.
 ```
 @src/FileName.cs Generate comprehensive unit tests fir this function including  edge cases.
 ```
+
+## Создание документации
+```
+@src/SomeClass.cs Generate documentation for this class.
+```
