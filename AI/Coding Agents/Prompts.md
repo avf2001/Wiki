@@ -3,6 +3,7 @@
 ## Изучение проекта
 ```
 Explain what this codebase does in a simple and understandable way.
+Analyze this repository and explain its architecture.
 ```
 
 ## Объяснение назначения теста
