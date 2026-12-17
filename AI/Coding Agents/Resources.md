@@ -3,6 +3,8 @@
 ## Skills
 
 - [Agent Skills](https://agentskills.io/)
+- [AgenticSkills](https://agenticskills.io/)
+- [skills-hub.ai](https://skills-hub.ai/)
 
 ### .NET Specific Skills
 
