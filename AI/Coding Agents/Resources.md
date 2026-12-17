@@ -1,4 +1,6 @@
 # Ресурсы
+- [Skills]()
+  - [.NET Specific Skills]()
 
 ## Skills
 
