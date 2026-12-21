@@ -6,6 +6,7 @@
 ## Blogs
 
 - [C#, .NET and AI: practical developer guides](https://thecodeman.net/blog)
+- [CodeWithMukesh](https://codewithmukesh.com/blog/)
 
 ## Skills
 
