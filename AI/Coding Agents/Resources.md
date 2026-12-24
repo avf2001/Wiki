@@ -12,6 +12,7 @@
 
 - [Agent Skills](https://agentskills.io/)
 - [AgenticSkills](https://agenticskills.io/)
+- [Skills.sh](https://www.skills.sh/)
 - [skills-hub.ai](https://skills-hub.ai/)
 
 ### .NET Specific Skills
