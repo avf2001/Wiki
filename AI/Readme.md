@@ -1,6 +1,4 @@
-- [Coding Agents](Coding%20Agents/Readme.md)
-- [Opencode](Opencode/README.md)
-- [Spec-Driven Development]()
+- [Programming](Programming)
 
 # Сценарии использования ИИ в разработке:
 - Автодополнение
