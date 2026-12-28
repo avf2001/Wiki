@@ -2,6 +2,7 @@
 - [Blogs](#blogs)
 - [Skills]()
   - [.NET Specific Skills]()
+- [Video]
 
 ## Blogs
 
@@ -21,3 +22,5 @@
 - [dotnet-skills](https://skills.managed-code.com/)
 - [Skills Evaluation Dashboard](https://dotnet.github.io/skills/)
 
+## Video
+- [WeAreDevelopers](https://www.wearedevelopers.com/videos)
