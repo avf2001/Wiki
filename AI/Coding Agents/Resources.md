@@ -2,7 +2,7 @@
 - [Blogs](#blogs)
 - [Skills]()
   - [.NET Specific Skills]()
-- [Video]
+- [Video](#video)
 
 ## Blogs
 
